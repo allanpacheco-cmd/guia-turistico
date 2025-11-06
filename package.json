@@ -9,15 +9,33 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-navigation/native": "^7.1.17",
+    "@react-navigation/stack": "^7.4.8",
     "axios": "^1.12.0",
     "expo": "~54.0.2",
+    "expo-image-picker": "~17.0.8",
     "expo-status-bar": "~3.0.8",
     "react": "19.1.0",
-    "react-native": "0.81.4"
+    "react-native": "0.81.4",
+    "react-native-maps": "1.20.1",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screen": "^1.0.1"
   },
   "devDependencies": {
     "@types/react": "~19.1.0",
     "typescript": "~5.9.2"
   },
-  "private": true
+  "private": true,
+  "description": "O desenvolvimento do aplicativo foi realizado em sala de aula com React Native, contando com o auxílio e orientação do professor [Sidney Silva](https://github.com/sidfast), o que possibilitou a aplicação prática dos conteúdos estudados.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guleDev/guia-turistico.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/guleDev/guia-turistico/issues"
+  },
+  "homepage": "https://github.com/guleDev/guia-turistico#readme"
 }
